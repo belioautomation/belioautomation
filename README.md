@@ -50,14 +50,14 @@ I design automations with practical engineering patterns such as **structured AI
 
 These projects represent the type of AI automation systems I focus on building.
 
-| Project                                 | What it demonstrates                                                                                        |
-| --------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| 📩 **AI Customer Support Email Triage** | AI classification, sentiment analysis, priority routing, escalation, and notifications                      |
-| 📧 **AI Email Assistant**               | Email analysis, structured AI output, priority detection, reply generation, human review, and audit logging |
-| 🔬 **AI Research Assistant**            | RAG pipeline, document processing, embeddings, vector search, and LLM-based retrieval                       |
-| 🧠 **Local AI Chatbot**                 | Private knowledge retrieval using local AI, Qdrant, and RAG                                                 |
-| 📝 **AI Content Factory**               | Research, content generation, processing, and multi-step publishing automation                              |
-| 🧾 **AI Expense Tracker**               | OCR/data extraction, AI processing, validation, and structured financial records                            |
+| Project | What it demonstrates |
+| --- | --- |
+| 🏢 **AI-Powered Business Operations Assistant** | AI Agent orchestration, PostgreSQL order management, webhook/API integration, and modular n8n sub-workflows |
+| 📩 **AI Customer Support Email Triage** | AI classification, sentiment analysis, priority routing, escalation, and automated replies |
+| 📰 **AI Content Factory** | RSS-based research, AI writing, image generation, asset storage, and social-copy preparation |
+| 🔬 **AI Research Assistant (RAG)** | Document ingestion, Gemini embeddings, Qdrant vector search, and context-grounded question answering |
+| 🧾 **AI Expense Tracker & Receipt Manager** | PDF receipt extraction, structured AI output, data normalization, expense logging, and threshold alerts |
+| 🧠 **Local AI Chatbot — Prototype** | PDF indexing and vector-storage experimentation with Gemini embeddings and Qdrant; chat retrieval integration remains in progress |
 
 ---
 
