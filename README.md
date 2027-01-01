@@ -168,12 +168,15 @@ My implementation priorities:
 
 ## Certifications & Professional Development
 
-- **TESDA** — Computer Systems Servicing NC II
-- **n8n** — n8n102 training
+| Credential | Issuing Organization | Issued | Credential ID |
+|---|---|---|---|
+| **Master AI for Web App Development** | Simplilearn | July 2026 | 10448591 |
+| **n8n Course: No Code AI Agent Builder** | Simplilearn | July 2026 | 10441597 |
+| **n8n102 — Integrations: APIs and Connected Workflows** | n8n | July 2026 | — |
+| **Apply AI: Analyze Customer Reviews** | Cisco Networking Academy | May 2026 | b46becde-d8b0-4410-a391-41fd968526a1 |
+| **Computer Systems Servicing NC II** | TESDA — Technical Education and Skills Development Authority | January 2025 – January 2030 | 25072202001812 |
 
-Continuously developing practical skills in AI automation, software engineering, API integration, and cybersecurity.
-
----
+These credentials reflect ongoing development across AI application development, AI agents, API integrations, customer-review analysis, and computer systems servicing.
 
 ## Career Interests
 
