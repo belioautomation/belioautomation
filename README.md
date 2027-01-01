@@ -130,7 +130,7 @@ These projects demonstrate my practical work across AI automation, workflow engi
 
 I approach automation as an engineering process, not just a sequence of connected nodes.
 
-\`\`\`text
+```text
 Incoming Request
        |
        v
@@ -153,7 +153,7 @@ Database / External API
        |
        v
 Response, Logging & Notification
-\`\`\`
+```
 
 My implementation priorities:
 
