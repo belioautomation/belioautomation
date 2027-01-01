@@ -1,226 +1,134 @@
 # Belio Sinangote
 
-### AI Automation Specialist | n8n Workflow Developer | AI & API Integrations
+### AI Automation Specialist | n8n Workflow Developer | AI Agents · API Integrations · Workflow Engineering
 
-I build **AI-powered automation workflows that connect LLMs, APIs, SaaS platforms, data sources, and business processes**.
+I build practical automation systems that connect **AI models, APIs, business applications, and data** to reduce repetitive work and improve how information moves through a process.
 
-My work focuses on turning repetitive manual processes into structured workflows using **n8n, LLMs, REST APIs, RAG, databases, and business applications**.
+My projects focus on more than connecting nodes: I work with **workflow design, structured AI outputs, validation, conditional routing, database operations, error handling, and human review** to make automations easier to understand and maintain.
 
-I design automations with practical engineering patterns such as **structured AI outputs, data validation, conditional routing, error handling, human review, notifications, and execution logging**.
-
----
-
-## 🚀 What I Build
-
-* **AI Workflow Automation** — intelligent workflows for repetitive business processes
-* **AI Email & Support Automation** — classification, prioritization, routing, drafting, and escalation
-* **AI Agents & LLM Workflows** — tool-connected AI workflows and structured decision-making
-* **RAG Systems** — document ingestion, embeddings, vector search, and knowledge retrieval
-* **API Integrations** — REST APIs, webhooks, authentication, JSON transformation, and third-party services
-* **Document & Data Automation** — OCR, extraction, validation, transformation, and structured storage
-* **Human-in-the-Loop Systems** — automated processing with human approval when decisions require review
+- **Primary focus:** AI automation, n8n workflows, AI agents, and LLM integrations
+- **Engineering interests:** API development, backend workflows, data handling, and security-aware system design
+- **Currently building:** portfolio projects that solve realistic business and operational problems
 
 ---
 
-## 🛠️ Technical Stack
+## What I Build
 
-### AI & Automation
-
-`n8n` · `OpenRouter` · `OpenAI` · `Google Gemini` · `Ollama`
-
-`LLMs` · `AI Agents` · `RAG` · `Embeddings` · `Prompt Engineering`
-
-### Integrations & Development
-
-`JavaScript` · `REST APIs` · `Webhooks` · `JSON`
-
-`Gmail API` · `Google Sheets API` · `Google Drive` · `Telegram Bot API` · `LinkedIn API`
-
-### Data & Infrastructure
-
-`PostgreSQL` · `Qdrant` · `Google Sheets` · `Docker` · `Linux`
-
-### Platforms
-
-`Google Workspace` · `GitHub` · `Telegram` · `Gmail`
+| Area | Practical work |
+|---|---|
+| **AI Workflow Automation** | Multi-step n8n workflows, business process automation, and system integrations |
+| **AI Agents & LLMs** | Tool-connected agents, prompt design, structured outputs, and task orchestration |
+| **Business Operations** | Order workflows, ticket triage, document processing, and operational notifications |
+| **RAG & Knowledge Systems** | Document ingestion, embeddings, vector search, and context-grounded responses |
+| **API Integrations** | REST APIs, webhooks, authentication, JSON transformation, and third-party services |
+| **Data & Infrastructure** | PostgreSQL, Qdrant, Google Sheets, Docker, and Linux |
 
 ---
 
-# ⭐ Selected Projects
+## Featured Projects
 
-These projects represent the type of AI automation systems I focus on building.
+A selection of projects that demonstrate different parts of my automation and engineering work. Each repository includes its own implementation details and current scope.
 
 | Project | What it demonstrates |
-| --- | --- |
-| 🏢 **AI-Powered Business Operations Assistant** | AI Agent orchestration, PostgreSQL order management, webhook/API integration, and modular n8n sub-workflows |
-| 📩 **AI Customer Support Email Triage** | AI classification, sentiment analysis, priority routing, escalation, and automated replies |
-| 📰 **AI Content Factory** | RSS-based research, AI writing, image generation, asset storage, and social-copy preparation |
-| 🔬 **AI Research Assistant (RAG)** | Document ingestion, Gemini embeddings, Qdrant vector search, and context-grounded question answering |
-| 🧾 **AI Expense Tracker & Receipt Manager** | PDF receipt extraction, structured AI output, data normalization, expense logging, and threshold alerts |
-| 🧠 **Local AI Chatbot — Prototype** | PDF indexing and vector-storage experimentation with Gemini embeddings and Qdrant; chat retrieval integration remains in progress |
+|---|---|
+| [**AI-Powered Business Operations Assistant**](https://github.com/belioautomation/AI-Powered-Business-Operations-Assistant) | Google Gemini-powered n8n agent, modular order-management sub-workflow, PostgreSQL queries, and webhook responses. |
+| [**AI Customer Support Ticket Triage**](https://github.com/belioautomation/AI-Customer-Support-Ticket-Triage) | Gmail monitoring, AI ticket classification, department and priority assignment, SLA targets, Google Sheets records, and Telegram alerts. |
+| [**AI Content Factory**](https://github.com/belioautomation/AI-Content-Factory-n8n-) | RSS-based research, Gemini-assisted blog and social-copy drafting, image generation, Google Drive asset storage, and Telegram notification. |
+| [**AI Research Assistant — RAG**](https://github.com/belioautomation/AI-Research-Assistant-RAG-with-n8n-Qdrant-OpenRouter-AI) | Separate document-ingestion and question-answering workflows using Gemini embeddings, Qdrant retrieval, and an OpenRouter chat model. |
+| [**AI Expense Tracker & Receipt Manager**](https://github.com/belioautomation/AI-Large-Expense-Tracker-Receipt-Manager) | PDF receipt extraction, structured AI output, JavaScript normalization, Google Sheets expense logging, and threshold-based alerts. |
+| [**Local AI Chatbot — RAG Prototype**](https://github.com/belioautomation/Local-AI-Chatbot-n8n-Qdrant-RAG-) | Experiments with PDF chunking, Gemini embeddings, and Qdrant indexing. The chat and knowledge-base management paths are still works in progress. |
+
+[**Explore all repositories →**](https://github.com/belioautomation?tab=repositories)
 
 ---
 
-# 🏗️ Automation Engineering
+## Technical Stack
 
-I focus on building workflows that are not only functional, but also **structured, maintainable, and reliable**.
+**Automation & AI**
 
-### Workflow Architecture
+\`n8n\` · \`Google Gemini\` · \`OpenAI\` · \`OpenRouter\` · \`Ollama\` · \`AI Agents\` · \`RAG\` · \`Embeddings\`
 
-```text
-Trigger
-   ↓
+**Development & Integration**
+
+\`JavaScript\` · \`REST APIs\` · \`Webhooks\` · \`JSON\` · \`Gmail API\` · \`Google Sheets API\` · \`Google Drive\` · \`Telegram Bot API\`
+
+**Data & Infrastructure**
+
+\`PostgreSQL\` · \`Qdrant\` · \`Docker\` · \`Linux\` · \`Google Workspace\` · \`Git\` · \`GitHub\`
+
+---
+
+## How I Approach Automation
+
+I aim to make workflows understandable, testable, and maintainable—not just functional.
+
+\`\`\`text
+Trigger / Incoming Request
+          |
+          v
 Input Validation
-   ↓
-Data Transformation
-   ↓
-AI / Business Logic
-   ↓
-Structured Output
-   ↓
-Conditional Routing
-   ↓
-External System / Human Review
-   ↓
-Logging & Notification
-```
-
-### Engineering Patterns
-
-* Modular workflow design
-* Structured AI outputs
-* JSON data transformation
-* Input and data validation
-* Conditional business logic
-* API integrations
-* Webhook-based workflows
-* Error handling and fallback logic
-* Human-in-the-loop approval
-* Execution logging
-* Credential isolation
-* Reusable automation patterns
-
----
-
-# 🤖 AI Automation Focus
-
-I use LLMs as components inside larger workflows rather than treating AI generation as the entire solution.
-
-### LLM Integration
-
-```text
-Business Event
-      ↓
-Data Collection
-      ↓
+          |
+          v
 Data Preparation
-      ↓
-LLM Processing
-      ↓
+          |
+          v
+AI Processing / Business Logic
+          |
+          v
 Structured Result
-      ↓
-Business Rules
-      ↓
-Action / Review
-```
+          |
+          v
+Validation & Conditional Routing
+          |
+          v
+Database / External Service / Human Review
+          |
+          v
+Response, Logging & Notification
+\`\`\`
 
-This allows AI outputs to be **validated, routed, stored, and connected to downstream systems**.
+Engineering practices I apply include:
 
-### RAG
-
-I have built document-based AI workflows involving:
-
-```text
-Documents
-   ↓
-Text Extraction
-   ↓
-Chunking
-   ↓
-Embeddings
-   ↓
-Vector Database
-   ↓
-Semantic Retrieval
-   ↓
-LLM
-   ↓
-Answer
-```
-
-Technologies include **Qdrant, embeddings, n8n, OpenRouter, and local AI with Ollama**.
+- Breaking complex processes into modular workflows
+- Validating inputs and normalizing data before downstream actions
+- Using structured outputs for AI-assisted processing
+- Separating AI interpretation from business rules and database operations
+- Handling missing information and unsupported requests explicitly
+- Keeping credentials in platform-managed credential stores
+- Documenting setup steps, architecture, demonstrations, and known limitations
 
 ---
 
-# 🔌 API & Integration Work
+## Certifications & Learning
 
-I work with APIs and webhooks to connect automation workflows with external systems.
+- **TESDA** — Computer Systems Servicing NC II
+- **Cisco Networking Academy** — Apply AI: Analyze Customer Reviews
+- **n8n Education Team** — Integrations: APIs & Connected Workflows
+- **Simplilearn** — Master AI for Web App Development
+- **Simplilearn** — n8n
 
-Experience includes:
-
-* REST API requests
-* JSON transformation
-* Webhooks
-* API authentication
-* Gmail integrations
-* Google Sheets integrations
-* Google Drive integrations
-* Telegram Bot API
-* LinkedIn API
-* AI provider APIs
-* Vector database integrations
+I continue developing my skills in **AI agents, workflow architecture, API integrations, software engineering, and cybersecurity fundamentals**.
 
 ---
 
-# 📚 Certifications
+## Open to Opportunities
 
-* **TESDA** — Computer Systems Servicing NC II
-* **Cisco Networking Academy** — Apply AI: Analyze Customer Reviews
-* **n8n Education Team** — Integrations: APIs & Connected Workflows
-* **Simplilearn** — Master AI for Web App Development
-* **Simplilearn** — n8n
+I'm interested in roles and projects involving:
 
----
-
-# 🎯 Current Focus
-
-I'm continuing to deepen my skills in:
-
-`AI Agents` · `LLM Orchestration` · `RAG`
-
-`n8n Architecture` · `API Integrations` · `AI Business Automation`
-
-My goal is to build automation systems that are **useful, testable, maintainable, and connected to real business processes**.
+- AI Automation / n8n Workflow Development
+- AI Integration and LLM Applications
+- AI Agents and RAG Systems
+- API and Backend Integration
+- Workflow Engineering and Business Process Automation
 
 ---
 
-# 💼 Open to Opportunities
+## Connect
 
-I'm interested in opportunities involving:
+| Platform | Contact |
+|---|---|
+| **Email** | [beliosinangote2@gmail.com](mailto:beliosinangote2@gmail.com) |
+| **LinkedIn** | [Belio Sinangote](https://www.linkedin.com/in/belio-sinangote-180375402/) |
+| **GitHub** | [@belioautomation](https://github.com/belioautomation) |
 
-* AI Automation
-* n8n Workflow Development
-* AI Integration
-* LLM Applications
-* AI Agents
-* RAG Systems
-* API Automation
-* Workflow Engineering
-* Business Process Automation
-
----
-
-# 🤝 Connect
-
-I'm open to opportunities involving **AI Automation, n8n Workflow Development, AI Integrations, LLM Applications, and Business Process Automation**.
-
-| Platform        | Contact                                                                               |
-| --------------- | ------------------------------------------------------------------------------------- |
-| 📧 **Email**    | [Email me](mailto:beliosinangote2@gmail.com)                                          |
-| 💼 **LinkedIn** | [Connect with me on LinkedIn](https://www.linkedin.com/in/belio-sinangote-180375402/) |
-
-### Let's Build Something Useful
-
-If you're looking for someone who can connect **AI, APIs, SaaS platforms, and business processes** into practical automation workflows, I'd be happy to connect.
-
-> **I build automation systems that turn repetitive business processes into intelligent, connected workflows.**
+> I build automation systems that connect AI, APIs, and business processes to turn repetitive work into structured workflows.
